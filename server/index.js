@@ -14,8 +14,8 @@ const users = [
 ];
 
 let posts = [
-  { id: 1, title: 'Первый пост', body: 'Текст первого поста' },
-  { id: 2, title: 'Второй пост', body: 'Текст второго поста' }
+  { id: 1, title: 'Первый пост', body: 'Lorem Ipsum' },
+  { id: 2, title: 'Второй пост', body: 'Lorem Ipsum: The Sequel' }
 ];
 
 let nextPostId = 3;
