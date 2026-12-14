@@ -30,12 +30,12 @@ npm install
 npm start
 
 # 2. Клиент (в другом терминале)
-cd client-app
+cd app
 npm install
 npm run dev
 
 # 3. Проверки (когда всё уже работает)
-cd client-app
+cd app
 npm run lint
 npm run build
 ```
